@@ -343,5 +343,7 @@ class DatabaseSeeder extends Seeder
         Setting::setValue('email', config('brand.email'));
         Setting::setValue('address', config('brand.address'));
         Setting::setValue('whatsapp', config('brand.whatsapp'));
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
